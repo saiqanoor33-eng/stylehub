@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StyleHub - Jackets</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+
+        <h2 class="logo">StyleHub</h2>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="jackets.html">Jackets</a></li>
+
+            <li><a href="perfumes.html">Perfumes</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+            <li>
+                <a href="cart.html">
+                    🛒 Cart
+                    <span id="cart-count">0</span>
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- ================= PRODUCTS ================= -->
+
+    <section class="section">
+
+        <h1>Our Jackets</h1>
+
+        <p class="section-description">
+            Choose your favorite jacket.
+        </p>
+
+
+        <div class="product-container">
+
+
+            <!-- PRODUCT 1 -->
+
+            <div class="product-card">
+
+                <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=600&q=80"
+                    alt="Leather Jacket">
+
+                <h3>Leather Jacket</h3>
+
+                <p>Premium leather jacket.</p>
+
+                <h3>Rs. 8,500</h3>
+
+                <!-- Button calls addToCart function -->
+                <button onclick="addToCart('Leather Jacket', 8500)" class="btn">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCT 2 -->
+
+            <div class="product-card">
+
+                <img src="https://images.unsplash.com/photo-1548883354-7622d03aca27?auto=format&fit=crop&w=600&q=80"
+                    alt="Winter Jacket">
+
+                <h3>Winter Jacket</h3>
+
+                <p>Warm and comfortable jacket.</p>
+
+                <h3>Rs. 6,500</h3>
+
+                <button onclick="addToCart('Winter Jacket', 6500)" class="btn">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCT 3 -->
+
+            <div class="product-card">
+
+                <img src="https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?auto=format&fit=crop&w=600&q=80"
+                    alt="Denim Jacket">
+
+                <h3>Denim Jacket</h3>
+
+                <p>Trendy denim jacket.</p>
+
+                <h3>Rs. 4,500</h3>
+
+                <button onclick="addToCart('Denim Jacket', 4500)" class="btn">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <p>© 2026 StyleHub</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

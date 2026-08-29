@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StyleHub - Cart</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <h2 class="logo">StyleHub</h2>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="jackets.html">Jackets</a></li>
+
+            <li><a href="perfumes.html">Perfumes</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+            <li>
+                <a href="cart.html">
+                    🛒 Cart
+                    <span id="cart-count">0</span>
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- CART -->
+
+    <section class="section">
+
+        <h1>Your Shopping Cart</h1>
+
+        <!-- JavaScript products ko yahan show karega -->
+        <div id="cart-items"></div>
+
+
+        <!-- Total price -->
+        <div class="cart-total">
+
+            <h2>
+                Total:
+                Rs. <span id="cart-total">0</span>
+            </h2>
+
+            <button onclick="checkout()" class="btn">
+                Checkout
+            </button>
+
+            <button onclick="clearCart()" class="btn remove-btn">
+                Clear Cart
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <p>© 2026 StyleHub</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
